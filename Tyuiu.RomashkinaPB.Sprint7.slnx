@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Project/">
+    <Project Path="Tyuiu.RomashkinaPB.Sprint7.Project.V11.Lib/Tyuiu.RomashkinaPB.Sprint7.Project.V11.Lib.csproj" />
+    <Project Path="Tyuiu.RomashkinaPB.Sprint7.Project.V11.Test/Tyuiu.RomashkinaPB.Sprint7.Project.V11.Test.csproj" Id="2bc9d220-4ebe-493d-9655-89d87efee9f9" />
+    <Project Path="Tyuiu.RomashkinaPB.Sprint7.Project.V11/Tyuiu.RomashkinaPB.Sprint7.Project.V11.csproj" />
+  </Folder>
+</Solution>
