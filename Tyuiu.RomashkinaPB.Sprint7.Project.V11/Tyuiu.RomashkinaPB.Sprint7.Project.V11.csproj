@@ -8,4 +8,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.RomashkinaPB.Sprint7.Project.V11.Lib\Tyuiu.RomashkinaPB.Sprint7.Project.V11.Lib.csproj" />
+  </ItemGroup>
+
 </Project>
