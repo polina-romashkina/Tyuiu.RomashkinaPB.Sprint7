@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.2" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Tyuiu.RomashkinaPB.Sprint7.Project.V11.Lib\Tyuiu.RomashkinaPB.Sprint7.Project.V11.Lib.csproj" />
   </ItemGroup>
 
